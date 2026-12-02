@@ -1,4 +1,4 @@
-# Graphic Design Director — Deep Universal Agent Skill (v0.7.3)
+# Graphic Design Director — Deep Universal Agent Skill (v0.7.4)
 
 A **self-contained, model-neutral art-direction skill** for serious graphic-design thinking and production. It runs as instructions on whichever model is already active in a compatible skill host. **No external model, API key, orchestration service or paid AI account is required.**
 
@@ -45,7 +45,7 @@ python -m pip install -r requirements-pipeline.txt
 python -m unittest discover -s tests -v
 ```
 
-The optional JSON contracts are tools for tracking real assignments; they are **not prerequisites** for everyday design work. No external model adapters are bundled.
+Every design assignment opens with a visible JSON breakdown. Local validation and project-tracking tools remain optional. No external model adapters are bundled.
 
 ## Honesty and rights
 

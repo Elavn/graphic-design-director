@@ -4,7 +4,7 @@
 
 Graphic Design Director equips a compatible AI assistant with structured design judgment: interpreting briefs, developing original concepts, composing layouts, choosing typography and color, adapting references faithfully, preserving approved brand assets, and reviewing real outputs. It uses **the model and graphics tools already available in your environment**—no extra AI provider, external model API, or paid subscription is required by the skill.
 
-> **Version:** 0.7.3 · **Format:** Agent Skills · **License:** MIT
+> **Version:** 0.7.4 · **Format:** Agent Skills · **License:** MIT
 
 ## Install with npx
 
@@ -23,6 +23,8 @@ npx skills add Elavn/graphic-design-director
 You can also inspect the installation options with `npx skills add --help`. For the manual/alternative installation process, see [INSTALL.md](skills/graphic-design-director/INSTALL.md).
 
 **Repository layout:** the installable skill is under [`skills/graphic-design-director/`](skills/graphic-design-director/), with its entrypoint at [`SKILL.md`](skills/graphic-design-director/SKILL.md).
+
+Each design assignment starts with a visible JSON breakdown before critique or production. See [worked examples](skills/graphic-design-director/examples/design-breakdowns.md).
 
 ## What it does
 

@@ -1,3 +1,8 @@
+## 0.7.4 - JSON-first design workflow
+
+- Added a visible opening brief across design modes, including follow-up revisions.
+- Added a schema and worked examples for multiple references, original ideas and revisions.
+
 ## 0.7.3 - Advertising reference studies
 
 - Added a structured study of 12 ads and guidance on how gesture, scale, typography and props carry a message.
