@@ -1,3 +1,8 @@
+## 0.7.3 - Advertising reference studies
+
+- Added a structured study of 12 ads and guidance on how gesture, scale, typography and props carry a message.
+- Added five manual review exercises for advertising adaptations and revisions.
+
 ## 0.7.1 — Targeted creative-regression hardening
 
 - Added concept-legibility, photographic-medium fidelity and custom-wordmark construction checks.

@@ -1,4 +1,4 @@
-# Graphic Design Director — Deep Universal Agent Skill (v0.7.2)
+# Graphic Design Director — Deep Universal Agent Skill (v0.7.3)
 
 A **self-contained, model-neutral art-direction skill** for serious graphic-design thinking and production. It runs as instructions on whichever model is already active in a compatible skill host. **No external model, API key, orchestration service or paid AI account is required.**
 

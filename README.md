@@ -4,7 +4,7 @@
 
 Graphic Design Director equips a compatible AI assistant with structured design judgment: interpreting briefs, developing original concepts, composing layouts, choosing typography and color, adapting references faithfully, preserving approved brand assets, and reviewing real outputs. It uses **the model and graphics tools already available in your environment**—no extra AI provider, external model API, or paid subscription is required by the skill.
 
-> **Version:** 0.7.2 · **Format:** Agent Skills · **License:** MIT
+> **Version:** 0.7.3 · **Format:** Agent Skills · **License:** MIT
 
 ## Install with npx
 

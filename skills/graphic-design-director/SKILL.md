@@ -47,6 +47,8 @@ Precedence: safety/rights → explicit current user constraints → approved bra
 
 Read [source-of-truth](references/source-of-truth.md), [brief fidelity](references/brief-fidelity.md), [constraint validation](references/constraint-validation.md) and [deep: reference analysis](references/deep/reference-intelligence.md) when source-led.
 
+For a set of ad references, or feedback that an ad feels bare or pasted together, use [visual relationships in advertising](references/advertising-relationships.md). Identify the relationship that carries the message and test whether it survives the adaptation. When a structured breakdown is requested, separate visible evidence, interpretation and the proposed design decision.
+
 ## 3. Analyze the assignment, not just the image
 
 Answer these five questions before drawing:

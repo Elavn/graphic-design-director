@@ -1,0 +1,298 @@
+{
+  "title": "Twelve advertising references for Graphic Design Director",
+  "scope": "A visual reading of the twelve supplied images in upload order. Pixel dimensions come from the original image files. Medium, palette roles, reading order and interpretation are visual judgments. Designer, typeface, official campaign status and provenance are unverified unless supplied by the owner.",
+  "references": [
+    {
+      "id": "R01",
+      "title": "Freedom as a destination",
+      "source": {
+        "filename": "44d326e5fa97f43ca7328a916598fbfa.jpg",
+        "width": 736,
+        "height": 920
+      },
+      "observed": {
+        "subject_and_action": "A man calls out from the doorway of a yellow bus. A green road sign carries the word Freedom and a direction arrow; a smaller sign recedes behind him.",
+        "composition_and_surface": "Grainy, angular illustration. The bus cuts diagonally across the foreground. A green-white-green ribbon passes in front of the figure and reappears at the bottom edge.",
+        "color_roles": "Yellow sets the street scene; dark green gives the road sign authority; chartreuse sky and rust clothing separate the layers.",
+        "typography_and_copy": "A two-size sans headline lives inside the sign. The small Pidgin setup leads into the oversized destination word."
+      },
+      "interpretation": {
+        "device": "direction",
+        "why_it_reads": "The sign promises to tell the viewer where to go, but its destination is an abstract political idea. The calling figure turns signage into a public question."
+      },
+      "proposed_skill_behavior": "Fit the words to the grammar of a familiar local object when that object changes how they read.",
+      "critique_test": "If the same line works equally well in a generic rectangle, the sign has become a frame. Preserve the political context when interpreting the piece."
+    },
+    {
+      "id": "R02",
+      "title": "Dewdrop earrings on a cuff",
+      "source": {
+        "filename": "9d65651316a10d972a67256bde0a061a.jpg",
+        "width": 736,
+        "height": 919
+      },
+      "observed": {
+        "subject_and_action": "Two long gold hooks and cream drops rest against a brown ribbed cuff. A palm enters at the upper right; a fine curved leader links the jewelry area to its label.",
+        "composition_and_surface": "Extreme diagonal close-up. Knit ribs give the fine gold wires a steady dark ground; the lower-right red area leaves room for a seasonal greeting.",
+        "color_roles": "Warm brown and red absorb light; tiny ivory pearls and gold edges carry the brightest highlights.",
+        "typography_and_copy": "Small script names the piece. A modest sans line introduces a larger handwritten Christmas greeting below."
+      },
+      "interpretation": {
+        "device": "material contrast",
+        "why_it_reads": "A sleeve associated with the season also works as a jewelry display. Two repeated arcs let the viewer compare the drops."
+      },
+      "proposed_skill_behavior": "For a Ziah product photograph, choose a surface that makes the clasp, silhouette and finish legible. Place the label where the leader can reach one item unambiguously.",
+      "critique_test": "If texture swallows a thin wire at phone size, adjust light or rotate the cuff. A sample product name cannot identify an unverified Ziah item."
+    },
+    {
+      "id": "R03",
+      "title": "Kindle ring and the holiday message",
+      "source": {
+        "filename": "5672002fa4f73ac651a292183ecd2cb0.jpg",
+        "width": 736,
+        "height": 920
+      },
+      "observed": {
+        "subject_and_action": "A hand in a red sleeve wears a mixed-metal ring. A white message bubble hangs above; a small script label and curved arrow sit near the fingers.",
+        "composition_and_surface": "The sleeve enters from the lower left. The hand makes a horizontal shelf across the middle; red breathing room separates the upper bubble from the ring.",
+        "color_roles": "Close reds tie backdrop, knit and nails together. White and silver separate the message and metal from the field.",
+        "typography_and_copy": "Everyday sans and emojis give the bubble a speaker. The fine script has the separate job of product identification."
+      },
+      "interpretation": {
+        "device": "voice plus detail",
+        "why_it_reads": "The bubble gives a festive mood. The hand supplies scale and the label tells the reader which object earned the close-up."
+      },
+      "proposed_skill_behavior": "Use two editorial voices only where each answers a different question. With supplied jewelry, preserve geometry and how the piece is worn.",
+      "critique_test": "A second bubble that only repeats the greeting weakens the product reveal. A scripted label too small to read cannot serve as the only product identifier."
+    },
+    {
+      "id": "R04",
+      "title": "The distance between two fingers",
+      "source": {
+        "filename": "ec26acb20f06f13afd70e0930caab6fb.jpg",
+        "width": 736,
+        "height": 919
+      },
+      "observed": {
+        "subject_and_action": "A red velvet glove enters from the right, thumb and index finger held close. Tiny words occupy the gap under a large Spanish setup at upper left; the wordmark closes the page.",
+        "composition_and_surface": "The gesture cuts into charcoal space. Falling pale flecks and a cropped white cuff establish season and depth. The gap between fingertips is the focal space.",
+        "color_roles": "Near-black sets off velvet red; type and fur share white highlights.",
+        "typography_and_copy": "The heavy two-line headline sets up ‘this close’. The miniature line between the fingers completes the thought; the lower wordmark is larger than that line."
+      },
+      "interpretation": {
+        "device": "gesture as measurement",
+        "why_it_reads": "The physical gap gives the phrase a visible unit of distance. The viewer completes the sentence by following the hand."
+      },
+      "proposed_skill_behavior": "Give a gesture a precise grammatical job. Size any necessary completion for the real placement; a caption can carry additional detail.",
+      "critique_test": "Open the fingers wider or move the tiny words to a corner and the joke changes. Thumbnail recognition and full-size reading need separate checks."
+    },
+    {
+      "id": "R05",
+      "title": "Santa drags an outsized sack",
+      "source": {
+        "filename": "e63e0013a80107946e42b63ee2712eac.jpg",
+        "width": 1000,
+        "height": 1250
+      },
+      "observed": {
+        "subject_and_action": "A small Santa leans back at the lower left and grips the gathered neck of a red sack. The sack grows beyond the right and bottom edges.",
+        "composition_and_surface": "Fabric folds converge at the hands. The diagonal from boots to grip opposes the direction of the load. The upper portion is open white space for the brand and message.",
+        "color_roles": "Red forms one huge mass. White provides the stage; dark burgundy type and black marks hold the upper and lower edges.",
+        "typography_and_copy": "Centered brand, two-tier message, and a narrow contact strip. Weight emphasizes the promised seasonal benefit."
+      },
+      "interpretation": {
+        "device": "force and scale",
+        "why_it_reads": "A body visibly straining against an object that exceeds the frame makes the burden tangible for a storage message."
+      },
+      "proposed_skill_behavior": "For a burden or relief concept, direct hands, stance, folds and crop as one action. Preserve white space where it makes the mass feel excessive.",
+      "critique_test": "A smiling Santa beside a bag of the same size would lose the effort. Do not infer how much storage the business supplies from the exaggeration."
+    },
+    {
+      "id": "R06",
+      "title": "Secret Santa chat and stocking",
+      "source": {
+        "filename": "f36465f3db81360ec1f44eb94f9ec0fc.jpg",
+        "width": 1200,
+        "height": 1500
+      },
+      "observed": {
+        "subject_and_action": "Alternating chat bubbles on the left discuss a gift. On the right a red stocking holds a cookie box and candy cane; small ornaments sit around it.",
+        "composition_and_surface": "A top-down-looking flat lay balances the left conversation against the diagonal stocking. The white cuff overlaps the lower box; small cast shadows give the objects height.",
+        "color_roles": "Deep teal field, red stocking, white cuff and light packaging. Two darker greens distinguish speakers.",
+        "typography_and_copy": "Informal sans, punctuation, emoji and a heart create turn-taking. The readable pack face gives the reveal a product identity."
+      },
+      "interpretation": {
+        "device": "conversation and reveal",
+        "why_it_reads": "The exchange supplies a real gifting dilemma. The stocking makes the food box read as an answer; the small ornaments add occasion."
+      },
+      "proposed_skill_behavior": "Give each speech turn a reason to exist and leave the product clear enough to answer the exchange. A busy scene can still have one primary relationship.",
+      "critique_test": "If the bubble sequence is reordered, check whether the reveal still follows the question. Avoid presenting invented dialogue as an actual customer endorsement."
+    },
+    {
+      "id": "R07",
+      "title": "The scarf around the hot drink",
+      "source": {
+        "filename": "f8099544aaa22cfb49f4d0daed2efcbb.jpg",
+        "width": 1199,
+        "height": 1498
+      },
+      "observed": {
+        "subject_and_action": "A red knitted scarf wraps a branded blue mug. Its front knot, two hanging fringed ends and rising steam are visible. A retail pack sits at the lower right.",
+        "composition_and_surface": "Central photographed-looking product, handle exposed on the right. Knit crosses in front of the mug and disappears behind its sides; the steam rises toward the headline.",
+        "color_roles": "Blue creates a cool field; the darker red knit and cocoa suggest warmth. Cream headline stands out over both.",
+        "typography_and_copy": "Rounded, heavy two-line headline. Brand at upper left, quieter utility information in a white footer, pack breaking its top edge."
+      },
+      "interpretation": {
+        "device": "wrap and temperature",
+        "why_it_reads": "The scarf wears the mug like a body. Knit, steam and the ‘heat’ phrase all contribute to the same sensory thought."
+      },
+      "proposed_skill_behavior": "A wearable prop should conform to the hero’s volume. Cross its contour, show the hidden turn and give the knot believable weight. Keep enough of the product exposed.",
+      "critique_test": "A flat scarf across the bottom could fit any object. Removing steam alone should weaken the temperature cue; removing the wrap should change the visual idea."
+    },
+    {
+      "id": "R08",
+      "title": "Recharge Naturally",
+      "source": {
+        "filename": "1e4ba098623184eb576f40db581c4cab.jpg",
+        "width": 735,
+        "height": 918
+      },
+      "observed": {
+        "subject_and_action": "A white connector sits on top of a green branded strip that dips into a cup of coffee. A 1% battery indicator floats above.",
+        "composition_and_surface": "One vertical axis aligns battery, plug, green shaft and liquid. The cup occupies the lower center and is cropped at the base; a short line of copy sits to the right.",
+        "color_roles": "Warm white isolates the silhouette. Green carries brand recognition and visually joins plug and coffee; one red sliver signals low power.",
+        "typography_and_copy": "Small tracked capitals sit away from the central axis. The battery figure is readable before the tagline."
+      },
+      "interpretation": {
+        "device": "object substitution",
+        "why_it_reads": "A coffee stirrer and a charging cable share a stem. That shared contour makes ‘recharge’ readable in two ways."
+      },
+      "proposed_skill_behavior": "Find compatible shapes or functions before fusing two objects. Preserve the visible joint and enough of both originals to decode them.",
+      "critique_test": "A charger lying next to a cup merely lists two things. A mock battery is a metaphor, never evidence for a measurable health claim."
+    },
+    {
+      "id": "R09",
+      "title": "Spill the magic",
+      "source": {
+        "filename": "568f53f54a0690eaf384b18083849391.jpg",
+        "width": 736,
+        "height": 920
+      },
+      "observed": {
+        "subject_and_action": "A dark splash above a red holiday cup has staggered branches and a star-like top. Compact stacked words sit to its left.",
+        "composition_and_surface": "The splash meets the lid along the central axis. Its irregular outline reads as a tree at a distance; the cup and its rightward shadow anchor it below.",
+        "color_roles": "Textured pale ground, red package, dark coffee with amber edges. Green emphasizes the final headline word and echoes the mark.",
+        "typography_and_copy": "Bold stacking makes ‘MAGIC’ a distinct beat; smaller italic support is tucked underneath. Brand signature at lower right."
+      },
+      "interpretation": {
+        "device": "emergent silhouette",
+        "why_it_reads": "A seasonal symbol grows out of the product’s own material. The word ‘spill’ gives the form an action and a source."
+      },
+      "proposed_skill_behavior": "Sketch the silhouette solid first, then add material and surface detail. Check whether the originating object remains identifiable at feed size.",
+      "critique_test": "Hover a separate tree above the lid and the causal reading disappears. The visible reference alone does not establish official commissioning."
+    },
+    {
+      "id": "R10",
+      "title": "Crowned profile",
+      "source": {
+        "filename": "9a6e0396885e4711ea87443d302a5e0c.jpg",
+        "width": 736,
+        "height": 888
+      },
+      "observed": {
+        "subject_and_action": "A monochrome profile faces right with eyes closed. A drawn crown hovers above the head; a second crown sits over a map shape inside the headline.",
+        "composition_and_surface": "Face and earring fill the lower center. Orange and black marks are stronger below the face and fade into a pale pattern higher up. The profile keeps a clear outline.",
+        "color_roles": "Black-and-white portrait supplies tonal depth; orange selects parts of the lettering and lower motif field.",
+        "typography_and_copy": "Tight display lockup nests a smaller word between two large lines. The map silhouette substitutes within the lettering."
+      },
+      "interpretation": {
+        "device": "graphic echo",
+        "why_it_reads": "The crown repeats at a different scale, tying portrait to title. Patterns frame the person while the clean skin tones hold attention."
+      },
+      "proposed_skill_behavior": "For an intentional collage, relate graphic marks by contour, alignment or repetition. Let contrast fall behind the feature the viewer must recognize.",
+      "critique_test": "A royal crown is meaningful here because of the title. Avoid assigning an ethnic origin to the motifs from appearance alone."
+    },
+    {
+      "id": "R11",
+      "title": "Black Consciousness Day",
+      "source": {
+        "filename": "d0b9f86321cf987a4e366b5f7faa82d9.jpg",
+        "width": 736,
+        "height": 920
+      },
+      "observed": {
+        "subject_and_action": "A black raised-fist sculpture edged with gold stands before three offset patterned bands. A November 20 date and Portuguese title sit above it.",
+        "composition_and_surface": "Bands pass behind the fist, leave the silhouette intact and stop before the outer margins. A small ground shadow gives the sculpture weight against the tan field.",
+        "color_roles": "Warm sand, black and gold form the stable base; red, green and yellow are concentrated inside the bands.",
+        "typography_and_copy": "Date, spaced introductory line and bold title establish an observance. A small side note and template-style contact area are subordinate."
+      },
+      "interpretation": {
+        "device": "symbol and historical context",
+        "why_it_reads": "The gesture, date and title carry commemorative meaning. The patterned bands add rhythm and focus attention on the raised hand."
+      },
+      "proposed_skill_behavior": "Carry positional logic into another brief: localize ornament behind a meaningful subject and preserve its outline. Establish the appropriate symbols from that brief.",
+      "critique_test": "Do not reclassify the fist or Portuguese observance as generic festive styling. Reference watermarks and sample contact details have no role in an adaptation."
+    },
+    {
+      "id": "R12",
+      "title": "One country, many rhythms",
+      "source": {
+        "filename": "f11079b0c350432d344d3033bb8d9af1.jpg",
+        "width": 736,
+        "height": 919
+      },
+      "observed": {
+        "subject_and_action": "Three dancers wear different green ensembles and are shown from above on a pale ground. Bent elbows, moving garments, beads and a light whisk give the figures distinct gestures.",
+        "composition_and_surface": "A loose triangle sets the rhythm. The upper dancer overlaps large ‘tgif’ lettering; the upper-right message and slim footer occupy openings around the bodies.",
+        "color_roles": "Greens connect three different silhouettes. Coral-colored beads and a small orange accent provide selective contrast; soft shadows ground the feet.",
+        "typography_and_copy": "Oversized lowercase type shares depth with the dancers. Widely tracked, much smaller copy states the national occasion."
+      },
+      "interpretation": {
+        "device": "group choreography",
+        "why_it_reads": "Common color gathers the people into a single image. Individual poses and dress make plurality legible before the Independence greeting is read."
+      },
+      "proposed_skill_behavior": "Use viewpoint, gesture and overlap to describe a group relationship. Give individuals distinct agency and keep key poses clear at small scale.",
+      "critique_test": "Identical portraits in a grid would say something different. Accurate cultural identification requires context beyond visible garments."
+    }
+  ],
+  "comparisons": [
+    {
+      "sources": [
+        "R02",
+        "R03"
+      ],
+      "decision": "With similar jewelry, lighting and palette, a cuff can display form or a hand can show fit. Choose the photograph to answer the shopper’s question."
+    },
+    {
+      "sources": [
+        "R03",
+        "R06"
+      ],
+      "decision": "A single bubble supplies voice. Multiple bubbles need an exchange whose outcome the product can answer."
+    },
+    {
+      "sources": [
+        "R04",
+        "R05",
+        "R08"
+      ],
+      "decision": "A small gap, a cropped-out load and a central shared silhouette each make different use of empty space. First identify what the space allows the viewer to perceive."
+    },
+    {
+      "sources": [
+        "R07",
+        "R09"
+      ],
+      "decision": "Wrapping relies on contact; transformation relies on a continuous silhouette. A physically plausible collage can still fail if the defining relation is missing."
+    },
+    {
+      "sources": [
+        "R01",
+        "R10",
+        "R11",
+        "R12"
+      ],
+      "decision": "Public signage, a portrait with a crown, a commemorative fist and a group dance carry different cultural meanings. Visual similarity cannot authorize swapping their symbols."
+    }
+  ]
+}
